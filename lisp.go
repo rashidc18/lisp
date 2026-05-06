@@ -1,10 +1,12 @@
 package main
 
 import (
-	"fmt"
+	"lisp/repl"
 )
 
 func main() {
-	fmt.Println("Hello, Lisp!")
+	r := repl.NewRepl()
+	r.Start()
 }
+
 
