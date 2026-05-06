@@ -1,0 +1,5 @@
+Simple Lisp interpreter in Go.
+
+go build lisp.go
+./lisp --help
+
